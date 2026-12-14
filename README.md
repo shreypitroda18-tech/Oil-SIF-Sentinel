@@ -22,7 +22,7 @@
 | :--- | :--- | :--- |
 | **🌐 Live Vercel App** | **[https://oil-sif-sentinel-sigma.vercel.app](https://oil-sif-sentinel-sigma.vercel.app)** | Production frontend deployed on Vercel |
 | **📹 AI Camera Surveillance** | **[https://oil-sif-sentinel-sigma.vercel.app/camera-safety](https://oil-sif-sentinel-sigma.vercel.app/camera-safety)** | Live 30 FPS Computer Vision worker tracking & PPE inspection |
-| **📂 GitHub Repository** | **[https://github.com/ladanikirtan10-cyber/oil-sif-sentinel](https://github.com/ladanikirtan10-cyber/oil-sif-sentinel)** | Complete open-source project repository |
+| **📂 GitHub Repository** | **[https://github.com/shreypitroda18-tech/Oil-SIF-Sentinel](https://github.com/shreypitroda18-tech/Oil-SIF-Sentinel)** | Complete open-source project repository |
 | **⚡ Vercel Project Dashboard** | **[https://vercel.com/kirtan-s-projects4/oil-sif-sentinel](https://vercel.com/kirtan-s-projects4/oil-sif-sentinel)** | CI/CD build logs, deployments, and analytics |
 
 ---
@@ -202,6 +202,6 @@ $$\text{Camera Frame} \longrightarrow \text{AI Detection} \longrightarrow \text{
 - **Problem Statement**: **SIH26165**
 - **Organization**: **Oil India Limited (OIL)**
 - **Project Name**: **OIL SIF SENTINEL**
-- **Author**: **Kirtan Ladani** ([@ladanikirtan10-cyber](https://github.com/ladanikirtan10-cyber))
+- **Author**: **Shrey Pitroda** ([@ladanikirtan10-cyber](https://github.com/ladanikirtan10-cyber))
 - **Live Deployment**: [https://oil-sif-sentinel-sigma.vercel.app](https://oil-sif-sentinel-sigma.vercel.app)
-- **GitHub Repository**: [https://github.com/ladanikirtan10-cyber/oil-sif-sentinel](https://github.com/ladanikirtan10-cyber/oil-sif-sentinel)
+- **GitHub Repository**: [@shreypitroda18-tech](https://github.com/shreypitroda18-tech/Oil-SIF-Sentinel)
